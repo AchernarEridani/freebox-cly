@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.10.0] - 2026-12-16
+
+### Added
+
+- report the channel the Freebox Player is showing ([5d04a40](https://github.com/William-De71/gladys-freebox/commit/5d04a403c5561c3699a2528fd929fc0b3694f6fa))
+
 ## [1.9.1] - 2026-12-11
 
 ### Fixed
@@ -133,6 +139,7 @@ each release from the Conventional Commits: do not edit it by hand.
 
 ## 1.0.0 (2026-07-24)
 
+[1.10.0]: https://github.com/William-De71/gladys-freebox/compare/v1.9.1...v1.10.0
 [1.9.1]: https://github.com/William-De71/gladys-freebox/compare/v1.9.0...v1.9.1
 [1.9.0]: https://github.com/William-De71/gladys-freebox/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/William-De71/gladys-freebox/compare/v1.7.0...v1.8.0
