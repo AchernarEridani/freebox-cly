@@ -9,6 +9,8 @@ Esta integración le permite controlar su **Freebox** desde Gladys Assistant, di
 
   ℹ️ **«Siguiente» / «Anterior» no cambian de canal**: son comandos de reproducción (pista o capítulo del contenido en curso). Para hacer zapping, use **«Canal»** (número directo), o **«Canal arriba»** / **«Canal abajo»**.
 
+  ℹ️ **«Canal» sigue al player**: un canal cambiado con el mando a distancia físico aparece en Gladys en unos 30 segundos. Fuera de la televisión en directo (una aplicación, la pantalla de inicio), se mantiene el último número conocido. Free no garantiza esta información: según el player y su versión, puede faltar.
+
   ℹ️ **«Reproducir» y «Pausa» funcionan como un interruptor**: la API de Freebox ofrece un único comando `play_pause` para ambos, así que los dos botones hacen lo mismo.
 
   ℹ️ **«Silencio» también es un interruptor**: cada pulsación silencia o restablece el sonido según el estado real del player, leído justo antes de enviar el comando.

@@ -9,6 +9,8 @@ This integration lets you control your **Freebox** from Gladys Assistant, direct
 
   ℹ️ **"Next" / "Previous" do not change channel**: they are media commands (track or chapter of what is playing). To zap, use **"Channel"** (direct number), or **"Channel up"** / **"Channel down"**.
 
+  ℹ️ **"Channel" follows the player**: a channel changed with the physical remote shows up in Gladys within about 30 seconds. Outside live TV (an app, the home screen), the last known number stays displayed. Free does not guarantee this information: depending on the player and its version, it may be missing.
+
   ℹ️ **"Play" and "Pause" act as a toggle**: the Freebox API exposes a single `play_pause` command for both, so the two buttons do the same thing.
 
   ℹ️ **"Mute" is a toggle too**: each press mutes or restores the sound based on the player's real state, read right before the command is sent.

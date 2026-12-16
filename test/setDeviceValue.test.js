@@ -4,7 +4,12 @@ import { setDeviceValue, pollDevice } from '../src/devices.js';
 import { COVER_STATE } from '../src/freebox/deviceMapping.js';
 
 const SELECTOR = 'ext-freebox';
-const gladys = { selector: SELECTOR };
+// The external ids whose last published value was forgotten.
+const forgotten = [];
+const gladys = {
+  selector: SELECTOR,
+  forgetPublishedStates: (externalId) => forgotten.push(externalId),
+};
 
 /** Prefix a native id the way the core requires. */
 const ext = (nativeId) => `ext:${SELECTOR}:${nativeId}`;
@@ -573,6 +578,8 @@ test('setting a channel number opens a tv: url', async () => {
       data: { url: 'tv:?channel=123' },
     },
   ]);
+  // So the next poll tells Gladys the real channel, even an unchanged one.
+  assert.deepEqual(forgotten, [playerFeature('channel').external_id]);
 });
 
 test('an invalid channel number is rejected instead of opening a broken url', async () => {

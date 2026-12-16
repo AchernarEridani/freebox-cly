@@ -30,7 +30,7 @@ const nodeValues = {
     { ep_id: 8, value: 80 },
   ],
 };
-const player = { power_state: 'running', volume: 25, mute: false };
+const player = { power_state: 'running', volume: 25, mute: false, channel: 1 };
 const connection = { state: 'up', media: 'ftth', rate_down: 2500000, rate_up: 125000 };
 // The rest of the box, edited by the tests; `requests` records the writes.
 const box = {
@@ -82,7 +82,18 @@ mock.module('../src/freebox/FreeboxClient.js', {
         if (path.endsWith('/status/')) {
           return {
             status: 200,
-            data: { success: true, result: { power_state: player.power_state } },
+            data: {
+              success: true,
+              result: {
+                power_state: player.power_state,
+                foreground_app: player.channel
+                  ? {
+                      package: 'fr.freebox.tv',
+                      context: { channel: { channelNumber: player.channel } },
+                    }
+                  : { package: 'com.netflix', context: {} },
+              },
+            },
           };
         }
         return {
@@ -189,13 +200,44 @@ test('a poll publishes only the values that changed', async () => {
   assert.deepEqual(statesOf(`${sensor.external_id}:8`), [80], 'the battery is not sent again');
 });
 
-test('a player just created gets its power, volume and mute at once', async () => {
+test('a player just created gets its power, channel, volume and mute at once', async () => {
   const device = discovered('freebox:player:1');
   await gladys.fake.deviceCreated(device);
 
   assert.deepEqual(statesOf(`${device.external_id}:binary`), [1]);
   assert.deepEqual(statesOf(`${device.external_id}:volume`), [25]);
   assert.deepEqual(statesOf(`${device.external_id}:volume-mute`), [0]);
+  assert.deepEqual(statesOf(`${device.external_id}:channel`), [1]);
+});
+
+test('a player reports the channel changed with its own remote', async () => {
+  const device = discovered('freebox:player:1');
+  const channels = () => statesOf(`${device.external_id}:channel`);
+
+  player.channel = 7;
+  await gladys.fake.poll(device);
+  assert.deepEqual(channels(), [1, 7]);
+
+  player.channel = null; // another app: the last channel is kept
+  await gladys.fake.poll(device);
+  assert.deepEqual(channels(), [1, 7]);
+
+  Object.assign(player, { power_state: 'standby', channel: 3 });
+  await gladys.fake.poll(device);
+  assert.deepEqual(channels(), [1, 7], 'nothing read in standby');
+  Object.assign(player, { power_state: 'running', channel: 7 });
+});
+
+test('a channel the player did not tune to is corrected by the next poll', async () => {
+  const device = discovered('freebox:player:1');
+  const feature = device.features.find((f) => f.type === 'channel');
+  const channels = () => statesOf(`${device.external_id}:channel`);
+
+  await gladys.fake.poll(device);
+  const before = channels().length;
+  await gladys.fake.setValue(device, feature, 998); // the player stays on 7
+  await gladys.fake.poll(device);
+  assert.deepEqual(channels().slice(before), [7]);
 });
 
 test('a camera just created gets a first image at once', async () => {

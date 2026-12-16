@@ -9,6 +9,8 @@ Cette intégration permet de contrôler votre **Freebox** depuis Gladys Assistan
 
   ℹ️ **« Suivant » / « Précédent » ne changent pas de chaîne** : ce sont des commandes de lecture (piste ou chapitre du média en cours). Pour zapper, utilisez **« Chaîne »** (numéro direct), ou **« Chaîne suivante »** / **« Chaîne précédente »**.
 
+  ℹ️ **« Chaîne » suit le player** : une chaîne changée avec la télécommande physique apparaît dans Gladys en 30 secondes environ. Hors de la télévision en direct (application, écran d'accueil), le dernier numéro connu reste affiché. Free ne garantit pas cette information : selon le player et sa version, elle peut être absente.
+
   ℹ️ **« Lecture » et « Pause » agissent comme une bascule** : l'API Freebox n'expose qu'une seule commande `play_pause` pour les deux, les deux boutons ont donc le même effet.
 
   ℹ️ **« Muet » est également une bascule** : chaque appui coupe ou rétablit le son selon l'état réel du player, lu juste avant l'envoi de la commande.

@@ -117,6 +117,36 @@ export function readFtth(ftth) {
 }
 
 /**
+ * Read the number of the TV channel a player is showing.
+ *
+ * The TV app describes it in `foreground_app.context.channel`; older firmwares
+ * only gave it in the URL of the app (`tv://?bouquetId=675&channel=7`). Free
+ * documents neither: the context is "left to the discretion of the application
+ * author", hence null for anything unexpected.
+ * @param {object} status - The `result` of `/player/{id}/api/v{n}/status/`.
+ * @returns {number|null} The channel number, null when the player is not
+ * showing a channel (another app, standby) or does not tell which one.
+ * @example
+ * readPlayerChannel({ foreground_app: { context: { channel: { channelNumber: 7 } } } }); // 7
+ */
+export function readPlayerChannel(status) {
+  const app = status && status.foreground_app;
+  if (!app || typeof app !== 'object') {
+    return null;
+  }
+  const valid = (value) => {
+    const number = finite(value);
+    return Number.isInteger(number) && number >= 1 ? number : null;
+  };
+  const channel = valid(app.context && app.context.channel && app.context.channel.channelNumber);
+  if (channel !== null) {
+    return channel;
+  }
+  const [, fromUrl] = /^tv:.*[?&]channel=(\d+)(?:&|$)/.exec(String(app.cur_url ?? '')) ?? [];
+  return valid(fromUrl);
+}
+
+/**
  * The hottest temperature sensor of the box.
  * @param {Array<{ value: number }>} sensors - readSystem().sensors.
  * @returns {number|null} The temperature in °C.

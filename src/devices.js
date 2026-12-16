@@ -19,7 +19,7 @@ import {
   readConnection,
   readServerExtras,
 } from './freebox/convert.js';
-import { readFtth, readSystem } from './freebox/read.js';
+import { readFtth, readPlayerChannel, readSystem } from './freebox/read.js';
 import { readValues, writeValues, COVER_STATE } from './freebox/deviceMapping.js';
 import { captureCameraImage } from './freebox/camera.js';
 import { PLAYER, SERVER } from './freebox/constants.js';
@@ -374,7 +374,7 @@ export async function pollDevice(gladys, client, appToken, rawDevice) {
 }
 
 /**
- * Poll a Freebox Player device (power, volume, mute).
+ * Poll a Freebox Player device (power, channel, volume, mute).
  * @param {object} gladys - The Gladys SDK instance.
  * @param {import('./freebox/FreeboxClient.js').FreeboxClient} client - Freebox client.
  * @param {string} appToken - The stored app token.
@@ -398,12 +398,14 @@ async function pollPlayer(gladys, client, appToken, device) {
   };
 
   const statusResponse = await client.playerRequest(appToken, { path: `${playerBaseUrl}/status/` });
-  const powerState =
-    statusResponse.data && statusResponse.data.result && statusResponse.data.result.power_state;
+  const status = (statusResponse.data && statusResponse.data.result) || {};
+  const powerState = status.power_state;
   pushState(DEVICE_FEATURE_TYPES.TELEVISION.BINARY, powerState === 'running' ? 1 : 0);
 
-  // Volume is only reachable when the player is running.
+  // Volume is only reachable when the player is running, and a player in
+  // standby shows no channel. Outside the TV app the last channel is kept.
   if (powerState === 'running') {
+    pushState(DEVICE_FEATURE_TYPES.TELEVISION.CHANNEL, readPlayerChannel(status));
     try {
       const volumeResponse = await client.playerRequest(appToken, {
         path: `${playerBaseUrl}/control/volume`,
@@ -883,6 +885,11 @@ async function setPlayerValue(gladys, client, appToken, device, feature, value) 
       path: `${playerBaseUrl}/control/open`,
       data: { url: `tv:?channel=${channel}` },
     });
+    // Gladys now shows the requested channel, whatever the player did with it
+    // (an unknown number, a channel outside the subscription). Forget the last
+    // published one, so the next poll sends the real channel even if it did
+    // not change.
+    gladys.forgetPublishedStates(feature.external_id);
     return;
   }
 

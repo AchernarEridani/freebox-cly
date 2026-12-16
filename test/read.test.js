@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 
 import {
   readFtth,
+  readPlayerChannel,
   readSystem,
   readHosts,
   readCalls,
@@ -185,5 +186,37 @@ test('readFtth gives null for a box without a fiber module reporting its power',
     { sfp_present: true, sfp_has_power_report: true, sfp_pwr_rx: 'n/a' },
   ]) {
     assert.equal(readFtth(ftth), null);
+  }
+});
+
+test('readPlayerChannel reads the channel of the TV app, in both known shapes', () => {
+  const inContext = (channelNumber) => ({
+    foreground_app: {
+      package: 'fr.freebox.tv',
+      cur_url: '',
+      context: { channel: { channelName: 'TF1', channelNumber } },
+    },
+  });
+  assert.equal(readPlayerChannel(inContext(1)), 1);
+  assert.equal(readPlayerChannel(inContext('12')), 12);
+  const inUrl = (url) => ({ foreground_app: { context: {}, cur_url: url } });
+  assert.equal(readPlayerChannel(inUrl('tv://?bouquetId=675&channel=7')), 7);
+  assert.equal(readPlayerChannel(inUrl('tv:?channel=908')), 908);
+});
+
+test('readPlayerChannel gives null when the player shows no known channel', () => {
+  for (const status of [
+    null,
+    undefined,
+    {},
+    { foreground_app: null },
+    { foreground_app: 'fr.freebox.tv' },
+    { foreground_app: { context: null, cur_url: null } },
+    { foreground_app: { context: { channel: { channelNumber: 0 } } } },
+    { foreground_app: { context: { channel: { channelNumber: 'n/a' } } } },
+    { foreground_app: { cur_url: 'https://example.com/?channel=7' } },
+    { foreground_app: { cur_url: 'tv://?bouquetId=675' } },
+  ]) {
+    assert.equal(readPlayerChannel(status), null);
   }
 });

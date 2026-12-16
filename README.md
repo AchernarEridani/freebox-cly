@@ -45,7 +45,7 @@ User documentation: [English](docs/en.md) · [Français](docs/fr.md) · [Deutsch
 
 - **Home automation**: opening and motion sensors, tamper contacts, battery levels, roller shutters (open / stop /
   close and position), alarm control panel (arm, disarm, skip the delay, state) and alarm keyfob.
-- **Freebox Players** exposing the local API: power, volume, mute, channel by number, media control and remote keys.
+- **Freebox Players** exposing the local API: power, volume, mute, channel by number (read back from the player), media control and remote keys.
 - **Cameras**: dashboard image refreshed every minute, fresh capture for the live view (ffmpeg reads the HLS stream).
 - **Internet connection**: a **Freebox Server** device with the state of the connection (`up`, `down`, `going_up`,
   `going_down`) and the download and upload rates in Mbit/s, to watch the line and trigger scenes when it drops.

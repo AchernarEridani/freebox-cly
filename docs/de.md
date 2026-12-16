@@ -9,6 +9,8 @@ Mit dieser Integration steuern Sie Ihre **Freebox** aus Gladys Assistant heraus,
 
   ℹ️ **„Weiter“ / „Zurück“ wechseln nicht den Sender**: Es sind Wiedergabebefehle (Titel oder Kapitel des laufenden Inhalts). Zum Umschalten verwenden Sie **„Sender“** (direkte Nummer) oder **„Sender auf“** / **„Sender ab“**.
 
+  ℹ️ **„Sender“ folgt dem Player**: Ein mit der Fernbedienung gewechselter Sender erscheint nach etwa 30 Sekunden in Gladys. Außerhalb des Live-Fernsehens (App, Startseite) bleibt die zuletzt bekannte Nummer angezeigt. Free garantiert diese Information nicht: Je nach Player und Version kann sie fehlen.
+
   ℹ️ **„Wiedergabe“ und „Pause“ wirken als Umschalter**: Die Freebox-API bietet für beide nur einen einzigen Befehl `play_pause`, beide Tasten bewirken also dasselbe.
 
   ℹ️ **„Stumm“ ist ebenfalls ein Umschalter**: Jeder Druck schaltet den Ton je nach tatsächlichem Zustand des Players stumm oder wieder ein; dieser wird direkt vor dem Senden des Befehls gelesen.
