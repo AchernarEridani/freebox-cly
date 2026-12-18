@@ -1,5 +1,5 @@
 # Freebox for Gladys Assistant CLY
-# --------------------------------
+# -------------------------------
 
 **English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
