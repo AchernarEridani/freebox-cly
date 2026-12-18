@@ -4,7 +4,8 @@
 
 // Local URL of the Freebox Server. Reachable on the LAN, always over HTTPS with
 // the Freebox self-signed certificate (see FREEBOX_CA_CERTS below).
-export const FREEBOX_LOCAL_URL = 'https://mafreebox.freebox.fr';
+// export const FREEBOX_LOCAL_URL = 'https://mafreebox.freebox.fr';
+export const FREEBOX_LOCAL_URL = 'https://192.168.1.254/';
 
 // Application identity declared to the Freebox during pairing. `app_id` MUST be
 // stable across versions: it is the key the Freebox uses to remember the grant.
