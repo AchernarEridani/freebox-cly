@@ -1,13 +1,15 @@
-# Gladys Freebox
+# Freebox for Gladys Assistant CLY
 
 [English](README.md) · [Français](README.fr.md) · **Deutsch** · [Español](README.es.md)
 
 [![Lizenz: Apache-2.0](https://img.shields.io/badge/Lizenz-Apache--2.0-blue.svg)](LICENSE)
-[![Neueste Version](https://img.shields.io/github/v/release/William-De71/gladys-freebox?sort=semver)](https://github.com/William-De71/gladys-freebox/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/William-De71/gladys-freebox/release.yml?branch=main&label=CI)](https://github.com/William-De71/gladys-freebox/actions/workflows/release.yml)
+[![Neueste Version](https://img.shields.io/github/v/release/AchernarEridani/freebox-cly?sort=semver)](https://github.com/AchernarEridani/freebox-cly/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/AchernarEridani/freebox-cly/release.yml?branch=main&label=CI)](https://github.com/AchernarEridani/freebox-cly/actions/workflows/release.yml)
 [![Gladys](https://img.shields.io/badge/Gladys-%E2%89%A5%205.3.0-2f6fb5)](https://gladysassistant.com)
 
 ![Freebox für Gladys Assistant](cover.jpg)
+
+> Fork von [Freebox for Gladys Assistant](https://github.com/William-De71/gladys-freebox) von William Deren (Apache-2.0), ab Version 1.10.0. In Freebox OS erscheint er als „Gladys Assistant CLY“, beide können nebeneinander installiert werden.
 
 Externe [Gladys Assistant](https://gladysassistant.com)-Integration, die Ihre **Freebox** in Gladys bringt:
 Hausautomations-Sensoren, Rollläden und Alarmanlage, Freebox Player (Ein/Aus, Lautstärke, Sender, Wiedergabe,
@@ -138,7 +140,7 @@ denselben IDs abgeleitet, sodass zwei gleichnamige Geräte nie kollidieren.
 ## Installation
 
 1. Öffnen Sie in Gladys (`>= 5.3.0`) **Integrationen**, suchen Sie **Freebox** im Katalog und installieren Sie sie.
-   Gladys lädt das Multi-Arch-Image (`linux/amd64`, `linux/arm64`) von `ghcr.io/william-de71/gladys-freebox`.
+   Gladys lädt das Multi-Arch-Image (`linux/amd64`, `linux/arm64`) von `ghcr.io/achernareridani/freebox-cly`.
 2. Gladys muss **hinter der Freebox** laufen (gleiches lokales Netzwerk), damit `mafreebox.freebox.fr` auf die Box
    zeigt.
 3. Koppeln Sie die Integration (siehe [Kopplung](#kopplung)), erteilen Sie die Berechtigungen in Freebox OS, dann
@@ -153,7 +155,7 @@ denselben IDs abgeleitet, sodass zwei gleichnamige Geräte nie kollidieren.
 | Freebox neu starten     | startet den Freebox Server neu (Berechtigung zum Ändern der Freebox-Einstellungen nötig)          |
 | Kopplung aufheben       | vergisst das App-Token; entziehen Sie die App auch in Freebox OS, um sie von der Box zu entfernen |
 
-Zu aktivierende Berechtigungen in **Freebox OS → Settings → Access management → Applications → Gladys Assistant**:
+Zu aktivierende Berechtigungen in **Freebox OS → Settings → Access management → Applications → Gladys Assistant CLY**:
 Hausautomation und Alarm, Kameras, Steuerung des Freebox Players, das Ändern der Einstellungen für den Neustart und
 den WLAN-Schalter sowie der Zugriff auf das Anrufprotokoll für das Widget und den Auslöser **Telefonanrufe**.
 Internetverbindung, WLAN-Zustand, Temperaturen und Netzwerkgeräte brauchen keine Berechtigung: Das Lesen der
@@ -238,7 +240,7 @@ npm test               # Unit-Tests (node --test), ohne Netzwerk und ohne Freebo
 npm run lint           # ESLint
 npm run format:check   # Prettier, wie in der CI
 npx github:GladysAssistant/integration-store . --skip-image-check   # Store-Prüfungen
-docker build -t gladys-freebox:dev .
+docker build -t freebox-cly:dev .
 ```
 
 `ffmpeg` muss im `PATH` liegen, um Kamerabilder aufzunehmen; das Docker-Image installiert es. Aufbau des Codes:

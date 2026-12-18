@@ -5,6 +5,9 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+This integration is a fork of [Freebox for Gladys Assistant](https://github.com/William-De71/gladys-freebox)
+at its version 1.10.0: the entries below up to 1.10.0 are the history of the original.
+
 ## [1.10.0] - 2026-12-16
 
 ### Added

@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "type": "device",
-  "name": "Freebox",
+  "name": "Freebox CLY",
   "description": {
     "en": "Control your Freebox home automation devices, players and cameras from Gladys.",
     "fr": "Contrôlez la domotique, les players et les caméras de votre Freebox depuis Gladys.",
@@ -9,9 +9,9 @@
     "es": "Controle la domótica, los reproductores y las cámaras de su Freebox desde Gladys."
   },
   "version": "1.10.0",
-  "docker_image": "ghcr.io/william-de71/gladys-freebox:1.10.0",
+  "docker_image": "ghcr.io/achernareridani/freebox-cly:1.10.0",
   "gladys_version": ">=5.3.0",
-  "cover_image": "https://raw.githubusercontent.com/William-De71/gladys-freebox/main/cover.jpg",
+  "cover_image": "https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/cover.jpg",
   "categories": ["security", "multimedia", "network"],
   "keywords": [
     "Free",
@@ -65,10 +65,10 @@
         "es": "Conceda los permisos"
       },
       "description": {
-        "en": "After pairing, open your Freebox settings (Freebox OS > Settings > Access management > Applications > Gladys Assistant) and enable the Home automation, Camera and Player permissions. Without them, the matching devices will not appear during discovery. The \"Reboot the Freebox\" action also needs the Freebox settings modification permission.",
-        "fr": "Après l'appairage, ouvrez les réglages de votre Freebox (Freebox OS > Paramètres > Gestion des accès > Applications > Gladys Assistant) et cochez les permissions Domotique, Caméra et Player. Sans elles, les appareils correspondants n'apparaîtront pas lors de la découverte. L'action « Redémarrer la Freebox » nécessite en plus la permission de modification des réglages de la Freebox.",
-        "de": "Öffnen Sie nach dem Koppeln die Einstellungen Ihrer Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant) und aktivieren Sie die Berechtigungen Hausautomation, Kamera und Player. Ohne sie erscheinen die entsprechenden Geräte bei der Suche nicht. Die Aktion „Freebox neu starten“ benötigt zusätzlich die Berechtigung zum Ändern der Freebox-Einstellungen.",
-        "es": "Tras la vinculación, abra los ajustes de su Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant) y active los permisos Domótica, Cámara y Player. Sin ellos, los dispositivos correspondientes no aparecerán durante la búsqueda. La acción «Reiniciar la Freebox» necesita además el permiso de modificación de los ajustes de la Freebox."
+        "en": "After pairing, open your Freebox settings (Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY) and enable the Home automation, Camera and Player permissions. Without them, the matching devices will not appear during discovery. The \"Reboot the Freebox\" action also needs the Freebox settings modification permission.",
+        "fr": "Après l'appairage, ouvrez les réglages de votre Freebox (Freebox OS > Paramètres > Gestion des accès > Applications > Gladys Assistant CLY) et cochez les permissions Domotique, Caméra et Player. Sans elles, les appareils correspondants n'apparaîtront pas lors de la découverte. L'action « Redémarrer la Freebox » nécessite en plus la permission de modification des réglages de la Freebox.",
+        "de": "Öffnen Sie nach dem Koppeln die Einstellungen Ihrer Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY) und aktivieren Sie die Berechtigungen Hausautomation, Kamera und Player. Ohne sie erscheinen die entsprechenden Geräte bei der Suche nicht. Die Aktion „Freebox neu starten“ benötigt zusätzlich die Berechtigung zum Ändern der Freebox-Einstellungen.",
+        "es": "Tras la vinculación, abra los ajustes de su Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY) y active los permisos Domótica, Cámara y Player. Sin ellos, los dispositivos correspondientes no aparecerán durante la búsqueda. La acción «Reiniciar la Freebox» necesita además el permiso de modificación de los ajustes de la Freebox."
       }
     }
   ],

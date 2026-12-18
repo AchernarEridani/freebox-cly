@@ -17,7 +17,7 @@ import {
   SILENT_TYPES,
 } from '../.github/scripts/release.mjs';
 
-const REPO = 'https://github.com/William-De71/gladys-freebox';
+const REPO = 'https://github.com/AchernarEridani/freebox-cly';
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
 let counter = 0;
@@ -135,7 +135,7 @@ test('groups the lines by section, breaking changes first, silent types out', ()
   assert.match(groups.get('Breaking changes')[0], /^- \*\*device:\*\* recreate the devices \(/);
   assert.match(
     groups.get('Fixed')[0],
-    /^- \*\*widgets:\*\* keep the cover \(\[#3\]\(https:\/\/github\.com\/William-De71\/gladys-freebox\/pull\/3\), \[\w{7}\]\(https:\/\/github\.com\/William-De71\/gladys-freebox\/commit\/\w{40}\)\)$/,
+    /^- \*\*widgets:\*\* keep the cover \(\[#3\]\(https:\/\/github\.com\/AchernarEridani\/freebox-cly\/pull\/3\), \[\w{7}\]\(https:\/\/github\.com\/AchernarEridani\/freebox-cly\/commit\/\w{40}\)\)$/,
   );
   assert.match(groups.get('Security')[0], /^- validate the image keys/);
   assert.equal(groups.get('Removed').length, 1);
@@ -154,7 +154,7 @@ test('adds the section on top of the existing history, with its comparison link'
   assert.ok(result.indexOf('## [9.0.0] - 2026-10-12') < result.indexOf(sections.trim()));
   assert.match(
     result,
-    /\n\[9\.0\.0\]: https:\/\/github\.com\/William-De71\/gladys-freebox\/compare\/v8\.9\.9\.\.\.v9\.0\.0\n/,
+    /\n\[9\.0\.0\]: https:\/\/github\.com\/AchernarEridani\/freebox-cly\/compare\/v8\.9\.9\.\.\.v9\.0\.0\n/,
   );
   // Idempotent: a second run changes nothing.
   assert.equal(changelog(result, [commit('feat: other')], '9.0.0', 'v8.9.9'), result);
@@ -232,7 +232,7 @@ test('the release notes are the section itself', () => {
 });
 
 test('bumps the manifest, package.json and the lockfile in place', () => {
-  const image = 'ghcr.io/william-de71/gladys-freebox:9.0.0';
+  const image = 'ghcr.io/achernareridani/freebox-cly:9.0.0';
   const manifest = read('../gladys-assistant-integration.json');
   const bumped = bumpManifest(manifest, '9.0.0', image);
   const before = manifest.split('\n');

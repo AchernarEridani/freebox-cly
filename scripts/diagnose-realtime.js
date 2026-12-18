@@ -142,7 +142,7 @@ async function trySession(baseApiUrl, token, appId) {
  * Open an authenticated session, trying both identities.
  *
  * A token pasted on the command line comes either from the integration
- * (app_id `fr.freebox.gladysassistant`) or from a previous `--pair` run
+ * (app_id `fr.freebox.gladyscly`) or from a previous `--pair` run
  * (`fr.freebox.gladysdiag`). The token alone does not say which, and the box
  * rejects the mismatch, so try both rather than guess.
  * @param {string} baseApiUrl - The versioned API base URL.

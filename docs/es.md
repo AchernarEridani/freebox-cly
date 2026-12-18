@@ -45,7 +45,7 @@ Esta integración le permite controlar su **Freebox** desde Gladys Assistant, di
 
 Tras la vinculación, abra los ajustes de su Freebox:
 
-**Freebox OS > Settings > Access management > Applications > Gladys Assistant**
+**Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY**
 
 (en la interfaz en francés: Paramètres > Gestion des accès > Applications) y **active** los siguientes permisos:
 
@@ -85,7 +85,7 @@ Se lee cada 30 segundos y no necesita ningún permiso en Freebox OS. Para recibi
 
 Añádalos desde la edición del panel (**Freebox** en la lista de widgets de integraciones). Cada uno tiene sus propios ajustes.
 
-![Los tres widgets Freebox: la box con sus velocidades y su tráfico, el registro de llamadas y los dispositivos de la red (ilustración generada, no una captura de pantalla)](https://raw.githubusercontent.com/William-De71/gladys-freebox/main/docs/assets/widgets.es.png)
+![Los tres widgets Freebox: la box con sus velocidades y su tráfico, el registro de llamadas y los dispositivos de la red (ilustración generada, no una captura de pantalla)](https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/docs/assets/widgets.es.png)
 
 | Widget               | Qué muestra                                                                                                                                                                                                                                                                                                                                                                    | Ajuste                                               |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
@@ -147,7 +147,7 @@ La acción **«Reiniciar la Freebox»** de la pantalla de configuración reinici
 - **Reinicio rechazado**: el permiso «Modificación de los ajustes de la Freebox» no está marcado.
 - **Sin imagen de cámara**: compruebe que la cámara muestra su flujo en Freebox OS. La imagen se actualiza cada minuto; la vista en directo captura una nueva bajo demanda.
 - **No aparece el dispositivo «Freebox Server»**: llegó con esta versión. Lance una búsqueda desde la pestaña **Descubrir** y añádalo.
-- **El widget Llamadas telefónicas pide un permiso**: marque **Acceso al registro de llamadas** para Gladys Assistant en Freebox OS; el widget se rellena en 30 segundos.
+- **El widget Llamadas telefónicas pide un permiso**: marque **Acceso al registro de llamadas** para Gladys Assistant CLY en Freebox OS; el widget se rellena en 30 segundos.
 - **Interruptor de Wi-Fi rechazado**: el permiso «Modificación de los ajustes de la Freebox» no está marcado.
 - **Un dispositivo sigue «conectado» tras irse**: la Freebox lo mantiene activo unos minutos después de su último tráfico; el activador actúa en cuanto la box lo marca como ido.
 - **Persianas a menudo inaccesibles**: vea [Persianas inaccesibles](#persianas-inaccesibles-freebox-delta). Compruebe también dónde está el Freebox Server: su radio io-homecontrol está dentro, y un mueble cerrado o un rack metálico reduce su alcance.

@@ -45,7 +45,7 @@ This integration lets you control your **Freebox** from Gladys Assistant, direct
 
 After pairing, open your Freebox settings:
 
-**Freebox OS > Settings > Access management > Applications > Gladys Assistant**
+**Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY**
 
 and **enable** the following permissions:
 
@@ -85,7 +85,7 @@ It is read every 30 seconds and needs no permission in Freebox OS. To be warned 
 
 Add them from the dashboard editor (**Freebox** in the list of integration widgets). Each one has its own settings.
 
-![The three Freebox widgets: the box with its rates and traffic, the call log and the devices of the network (generated illustration, not a screenshot)](https://raw.githubusercontent.com/William-De71/gladys-freebox/main/docs/assets/widgets.en.png)
+![The three Freebox widgets: the box with its rates and traffic, the call log and the devices of the network (generated illustration, not a screenshot)](https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/docs/assets/widgets.en.png)
 
 | Widget          | What it shows                                                                                                                                                                                                                                                                                              | Setting                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -147,7 +147,7 @@ The **"Reboot the Freebox"** action on the configuration screen restarts your Fr
 - **Reboot refused**: the "Freebox settings modification" permission is not ticked.
 - **No camera image**: check that the camera shows its stream in Freebox OS. The image is refreshed every minute; the live view captures a new one on demand.
 - **No "Freebox Server" device**: it appeared with this version. Run a scan from the **Discover** tab, then add it.
-- **The Phone calls widget asks for a permission**: tick **Call log access** for Gladys Assistant in Freebox OS; the widget fills within 30 seconds.
+- **The Phone calls widget asks for a permission**: tick **Call log access** for Gladys Assistant CLY in Freebox OS; the widget fills within 30 seconds.
 - **Wi-Fi switch refused**: the "Freebox settings modification" permission is not ticked.
 - **A device stays "connected" after leaving**: the Freebox keeps it active for a few minutes after its last traffic; the trigger fires once the box marks it gone.
 - **Shutters often unreachable**: see [Unreachable shutters](#unreachable-shutters-freebox-delta). Also check where the Freebox Server sits: its io-homecontrol radio is inside, and a closed cabinet or a metal rack shortens its range.

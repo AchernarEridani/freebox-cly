@@ -23,9 +23,9 @@ RUN node -e "const [a, b, c] = process.versions.node.split('.').map(Number); \
 ARG VERSION=dev
 
 # OCI labels: where the code lives, under which licence, which version.
-LABEL org.opencontainers.image.title="Gladys Freebox" \
+LABEL org.opencontainers.image.title="Freebox for Gladys Assistant CLY" \
       org.opencontainers.image.description="Gladys Assistant integration for the Freebox: home automation, players and cameras, on the local network" \
-      org.opencontainers.image.source="https://github.com/William-De71/gladys-freebox" \
+      org.opencontainers.image.source="https://github.com/AchernarEridani/freebox-cly" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.version="${VERSION}"
 

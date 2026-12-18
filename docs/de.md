@@ -45,7 +45,7 @@ Mit dieser Integration steuern Sie Ihre **Freebox** aus Gladys Assistant heraus,
 
 Öffnen Sie nach der Kopplung die Einstellungen Ihrer Freebox:
 
-**Freebox OS > Settings > Access management > Applications > Gladys Assistant**
+**Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY**
 
 (in der französischen Oberfläche: Paramètres > Gestion des accès > Applications) und **aktivieren** Sie folgende Berechtigungen:
 
@@ -85,7 +85,7 @@ Es wird alle 30 Sekunden gelesen und braucht keine Berechtigung in Freebox OS. U
 
 Fügen Sie sie im Dashboard-Editor hinzu (**Freebox** in der Liste der Integrations-Widgets). Jedes hat eigene Einstellungen.
 
-![Die drei Freebox-Widgets: die Box mit Datenraten und Verkehr, das Anrufprotokoll und die Netzwerkgeräte (generierte Illustration, kein Screenshot)](https://raw.githubusercontent.com/William-De71/gladys-freebox/main/docs/assets/widgets.de.png)
+![Die drei Freebox-Widgets: die Box mit Datenraten und Verkehr, das Anrufprotokoll und die Netzwerkgeräte (generierte Illustration, kein Screenshot)](https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/docs/assets/widgets.de.png)
 
 | Widget         | Was es anzeigt                                                                                                                                                                                                                                                                                                                               | Einstellung                                            |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
@@ -147,7 +147,7 @@ Die Aktion **„Freebox neu starten“** im Konfigurationsbildschirm startet Ihr
 - **Neustart abgelehnt**: Die Berechtigung „Änderung der Freebox-Einstellungen“ ist nicht aktiviert.
 - **Kein Kamerabild**: Prüfen Sie, ob die Kamera ihren Stream in Freebox OS anzeigt. Das Bild wird jede Minute aktualisiert; die Live-Ansicht nimmt bei Bedarf ein neues auf.
 - **Kein Gerät „Freebox Server“**: Es ist mit dieser Version hinzugekommen. Starten Sie einen Scan im Tab **Entdecken** und fügen Sie es dann hinzu.
-- **Das Widget Telefonanrufe verlangt eine Berechtigung**: Aktivieren Sie in Freebox OS **Zugriff auf das Anrufprotokoll** für Gladys Assistant; das Widget füllt sich innerhalb von 30 Sekunden.
+- **Das Widget Telefonanrufe verlangt eine Berechtigung**: Aktivieren Sie in Freebox OS **Zugriff auf das Anrufprotokoll** für Gladys Assistant CLY; das Widget füllt sich innerhalb von 30 Sekunden.
 - **WLAN-Schalter abgelehnt**: Die Berechtigung „Änderung der Freebox-Einstellungen“ ist nicht aktiviert.
 - **Ein Gerät bleibt nach dem Gehen „verbunden“**: Die Freebox hält es einige Minuten nach seinem letzten Datenverkehr aktiv; der Auslöser greift, sobald die Box es als getrennt markiert.
 - **Rollläden oft nicht erreichbar**: siehe [Nicht erreichbare Rollläden](#nicht-erreichbare-rollläden-freebox-delta). Prüfen Sie auch den Standort des Freebox Servers: Sein io-homecontrol-Funkmodul sitzt im Gerät, und ein geschlossener Schrank oder ein Metallgehäuse verringert die Reichweite.

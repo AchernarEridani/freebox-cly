@@ -45,7 +45,7 @@ Cette intégration permet de contrôler votre **Freebox** depuis Gladys Assistan
 
 Après l'appairage, ouvrez les réglages de votre Freebox :
 
-**Freebox OS > Paramètres > Gestion des accès > Applications > Gladys Assistant**
+**Freebox OS > Paramètres > Gestion des accès > Applications > Gladys Assistant CLY**
 
 et **cochez** les permissions suivantes :
 
@@ -85,7 +85,7 @@ Il est lu toutes les 30 secondes et ne demande aucune permission dans Freebox OS
 
 Ajoutez-les depuis l'édition du tableau de bord (**Freebox** dans la liste des widgets d'intégration). Chacun a ses propres réglages.
 
-![Les trois widgets Freebox : la box avec ses débits et son trafic, le journal d'appels et les appareils du réseau (illustration générée, pas une capture d'écran)](https://raw.githubusercontent.com/William-De71/gladys-freebox/main/docs/assets/widgets.fr.png)
+![Les trois widgets Freebox : la box avec ses débits et son trafic, le journal d'appels et les appareils du réseau (illustration générée, pas une capture d'écran)](https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/docs/assets/widgets.fr.png)
 
 | Widget               | Ce qu'il affiche                                                                                                                                                                                                                                                                                                                                                | Réglage                                                     |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -147,7 +147,7 @@ L'action **« Redémarrer la Freebox »** de l'écran de configuration relance v
 - **Redémarrage refusé** : la permission « Modification des réglages de la Freebox » n'est pas cochée.
 - **Pas d'image de caméra** : vérifiez que la caméra affiche son flux dans Freebox OS. L'image est rafraîchie chaque minute ; la vue en direct en capture une nouvelle à la demande.
 - **Pas d'appareil « Freebox Server »** : il est apparu avec cette version. Lancez un scan depuis l'onglet **Découverte**, puis ajoutez-le.
-- **Le widget Appels téléphoniques demande une permission** : cochez **Accès au journal d'appels** pour Gladys Assistant dans Freebox OS ; le widget se remplit dans les 30 secondes.
+- **Le widget Appels téléphoniques demande une permission** : cochez **Accès au journal d'appels** pour Gladys Assistant CLY dans Freebox OS ; le widget se remplit dans les 30 secondes.
 - **Interrupteur Wi-Fi refusé** : la permission « Modification des réglages de la Freebox » n'est pas cochée.
 - **Un appareil reste « connecté » après son départ** : la Freebox le garde actif quelques minutes après son dernier échange ; le déclencheur part dès que la box le marque comme parti.
 - **Volets souvent injoignables** : voir [Volets injoignables](#volets-injoignables-freebox-delta). Vérifiez aussi l'emplacement du Freebox Server : sa radio io-homecontrol est à l'intérieur, et un meuble fermé ou une baie métallique réduit sa portée.

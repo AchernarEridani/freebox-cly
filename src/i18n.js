@@ -250,10 +250,10 @@ export const TEXTS = {
     es: 'Ninguna llamada perdida en el registro de la Freebox.',
   },
   callsNoPermission: {
-    en: 'The call log needs the "Call log access" permission: in Freebox OS > Settings > Access management > Applications, edit Gladys Assistant and tick it.',
-    fr: "Le journal d'appels nécessite la permission « Accès au journal d'appels » : dans Freebox OS > Paramètres > Gestion des accès > Applications, modifiez Gladys Assistant et cochez-la.",
-    de: 'Das Anrufprotokoll benötigt die Berechtigung „Zugriff auf das Anrufprotokoll“: In Freebox OS > Settings > Access management > Applications Gladys Assistant bearbeiten und sie aktivieren.',
-    es: 'El registro de llamadas necesita el permiso «Acceso al registro de llamadas»: en Freebox OS > Settings > Access management > Applications, edite Gladys Assistant y márquelo.',
+    en: 'The call log needs the "Call log access" permission: in Freebox OS > Settings > Access management > Applications, edit Gladys Assistant CLY and tick it.',
+    fr: "Le journal d'appels nécessite la permission « Accès au journal d'appels » : dans Freebox OS > Paramètres > Gestion des accès > Applications, modifiez Gladys Assistant CLY et cochez-la.",
+    de: 'Das Anrufprotokoll benötigt die Berechtigung „Zugriff auf das Anrufprotokoll“: In Freebox OS > Settings > Access management > Applications Gladys Assistant CLY bearbeiten und sie aktivieren.',
+    es: 'El registro de llamadas necesita el permiso «Acceso al registro de llamadas»: en Freebox OS > Settings > Access management > Applications, edite Gladys Assistant CLY y márquelo.',
   },
 
   callsUnavailable: {
@@ -429,10 +429,10 @@ export const TEXTS = {
     es: 'Wi-Fi apagado.',
   },
   settingsPermission: {
-    en: 'Refused by the Freebox: tick the "Freebox settings modification" permission of Gladys Assistant in Freebox OS.',
-    fr: 'Refusé par la Freebox : cochez la permission « Modification des réglages de la Freebox » de Gladys Assistant dans Freebox OS.',
-    de: 'Von der Freebox abgelehnt: Aktivieren Sie in Freebox OS die Berechtigung „Änderung der Freebox-Einstellungen“ von Gladys Assistant.',
-    es: 'Rechazado por la Freebox: marque el permiso «Modificación de los ajustes de la Freebox» de Gladys Assistant en Freebox OS.',
+    en: 'Refused by the Freebox: tick the "Freebox settings modification" permission of Gladys Assistant CLY in Freebox OS.',
+    fr: 'Refusé par la Freebox : cochez la permission « Modification des réglages de la Freebox » de Gladys Assistant CLY dans Freebox OS.',
+    de: 'Von der Freebox abgelehnt: Aktivieren Sie in Freebox OS die Berechtigung „Änderung der Freebox-Einstellungen“ von Gladys Assistant CLY.',
+    es: 'Rechazado por la Freebox: marque el permiso «Modificación de los ajustes de la Freebox» de Gladys Assistant CLY en Freebox OS.',
   },
 
   actionFailed: {

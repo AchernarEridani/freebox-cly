@@ -136,7 +136,7 @@ test('widget illustrations: one per language, shown by its README and its doc', 
     assert.ok(read(`../${READMES[language]}`).includes(`](${image})`), `${READMES[language]}`);
     assert.ok(
       read(`../docs/${language}.md`).includes(
-        `](https://raw.githubusercontent.com/William-De71/gladys-freebox/main/${image})`,
+        `](https://raw.githubusercontent.com/AchernarEridani/freebox-cly/main/${image})`,
       ),
       `docs/${language}.md`,
     );

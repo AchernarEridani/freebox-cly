@@ -5,3 +5,8 @@ This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
 Freebox is a trademark of Free. This integration talks to the Freebox over its
 local Freebox OS API and is not affiliated with or endorsed by Free.
+
+Freebox for Gladys Assistant CLY is a fork of "Gladys Freebox"
+(https://github.com/William-De71/gladys-freebox), Copyright 2026 William Deren,
+at its version 1.10.0. Modifications: renamed, own image and repository, and its
+own Freebox application identity (app_id `fr.freebox.gladyscly`).

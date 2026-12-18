@@ -721,7 +721,7 @@ async function setServerValue(gladys, client, appToken, feature, key, value) {
     if (e.code === 'insufficient_rights') {
       throw new Error(
         'Freebox refused to switch the Wi-Fi: tick the "Freebox settings modification" ' +
-          'permission of Gladys Assistant in Freebox OS',
+          'permission of Gladys Assistant CLY in Freebox OS',
         { cause: e },
       );
     }

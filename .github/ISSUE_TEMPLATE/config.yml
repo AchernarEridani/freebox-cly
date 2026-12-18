@@ -4,5 +4,5 @@ contact_links:
     url: https://community.gladysassistant.com/t/probleme-installation-integration-freebox/10399
     about: Questions and feedback, in the thread of the integration.
   - name: Security problem
-    url: https://github.com/William-De71/gladys-freebox/security/advisories/new
+    url: https://github.com/AchernarEridani/freebox-cly/security/advisories/new
     about: Report it privately, never in a public issue.

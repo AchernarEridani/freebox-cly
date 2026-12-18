@@ -91,7 +91,7 @@ export function createWatcher({
         if (code === 'insufficient_rights') {
           logger.info(
             'Freebox call log not readable: tick the "Call log access" permission of ' +
-              'Gladys Assistant in Freebox OS to get the calls widget and trigger.',
+              'Gladys Assistant CLY in Freebox OS to get the calls widget and trigger.',
           );
         } else {
           logger.warn(`Freebox: unable to read the call log: ${e.message}`);

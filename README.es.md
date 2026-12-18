@@ -1,13 +1,15 @@
-# Gladys Freebox
+# Freebox for Gladys Assistant CLY
 
 [English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Español**
 
 [![Licencia: Apache-2.0](https://img.shields.io/badge/licencia-Apache--2.0-blue.svg)](LICENSE)
-[![Última versión](https://img.shields.io/github/v/release/William-De71/gladys-freebox?sort=semver)](https://github.com/William-De71/gladys-freebox/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/William-De71/gladys-freebox/release.yml?branch=main&label=CI)](https://github.com/William-De71/gladys-freebox/actions/workflows/release.yml)
+[![Última versión](https://img.shields.io/github/v/release/AchernarEridani/freebox-cly?sort=semver)](https://github.com/AchernarEridani/freebox-cly/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/AchernarEridani/freebox-cly/release.yml?branch=main&label=CI)](https://github.com/AchernarEridani/freebox-cly/actions/workflows/release.yml)
 [![Gladys](https://img.shields.io/badge/Gladys-%E2%89%A5%205.3.0-2f6fb5)](https://gladysassistant.com)
 
 ![Freebox para Gladys Assistant](cover.jpg)
+
+> Fork de [Freebox for Gladys Assistant](https://github.com/William-De71/gladys-freebox) de William Deren (Apache-2.0), desde la versión 1.10.0. Aparece en Freebox OS como «Gladys Assistant CLY», por lo que ambos pueden instalarse a la vez.
 
 Integración externa de [Gladys Assistant](https://gladysassistant.com) que lleva su **Freebox** a Gladys: sensores
 domóticos, persianas y alarma, Freebox Players (encendido, volumen, canales, reproducción, teclas del mando), cámaras,
@@ -137,7 +139,7 @@ selectores se derivan de los mismos identificadores, así que dos homónimos nun
 ## Instalación
 
 1. En Gladys (`>= 5.3.0`), abra **Integraciones**, busque **Freebox** en el catálogo e instálela. Gladys descarga la
-   imagen multiarquitectura (`linux/amd64`, `linux/arm64`) desde `ghcr.io/william-de71/gladys-freebox`.
+   imagen multiarquitectura (`linux/amd64`, `linux/arm64`) desde `ghcr.io/achernareridani/freebox-cly`.
 2. Gladys debe ejecutarse **detrás de la Freebox** (misma red local), para que `mafreebox.freebox.fr` apunte a la
    caja.
 3. Vincule la integración (vea [Vinculación](#vinculación)), conceda los permisos en Freebox OS, luego
@@ -152,7 +154,7 @@ selectores se derivan de los mismos identificadores, así que dos homónimos nun
 | Reiniciar la Freebox    | reinicia el Freebox Server (necesita el permiso de modificación de los ajustes de la Freebox) |
 | Desvincular la Freebox  | olvida el token; revoque también la aplicación en Freebox OS para quitarla de la caja         |
 
-Permisos que activar en **Freebox OS → Settings → Access management → Applications → Gladys Assistant**: domótica y
+Permisos que activar en **Freebox OS → Settings → Access management → Applications → Gladys Assistant CLY**: domótica y
 alarma, cámaras, control del Freebox Player, la modificación de los ajustes para el reinicio y el interruptor de
 Wi-Fi, y el acceso al registro de llamadas para el widget y el activador **Llamadas telefónicas**. La conexión a
 internet, el estado del Wi-Fi, las temperaturas y los dispositivos de la red no necesitan ningún permiso: leer los
@@ -236,7 +238,7 @@ npm test               # pruebas unitarias (node --test), sin red ni Freebox
 npm run lint           # ESLint
 npm run format:check   # Prettier, como en la CI
 npx github:GladysAssistant/integration-store . --skip-image-check   # comprobaciones del store
-docker build -t gladys-freebox:dev .
+docker build -t freebox-cly:dev .
 ```
 
 `ffmpeg` debe estar en el `PATH` para capturar las imágenes de las cámaras; la imagen Docker lo instala. Organización

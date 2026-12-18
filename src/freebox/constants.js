@@ -9,10 +9,10 @@ export const FREEBOX_LOCAL_URL = 'https://mafreebox.freebox.fr';
 // Application identity declared to the Freebox during pairing. `app_id` MUST be
 // stable across versions: it is the key the Freebox uses to remember the grant.
 export const APP_IDENTITY = {
-  app_id: 'fr.freebox.gladysassistant',
-  app_name: 'Gladys Assistant',
+  app_id: 'fr.freebox.gladyscly',
+  app_name: 'Gladys Assistant CLY',
   app_version: 'v1.0.0',
-  device_name: 'Gladys Integration',
+  device_name: 'Gladys Integration CLY',
 };
 
 // Config key (NOT declared in config_schema) used to persist the app token
