@@ -15,7 +15,7 @@ import dns from "node:dns";
 const FREEBOX_HOST = "mafreebox.freebox.fr";
 
 /**
- * Main function
+ * Main javascript function
  */
 export function createFreeboxAgent(freeboxIp) {
   return new https.Agent({
