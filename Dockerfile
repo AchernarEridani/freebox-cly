@@ -14,6 +14,8 @@
 
 FROM node:24-alpine
 
+USER root
+
 # Node.js 24.22.1 is the October 2026 security release (Brotli decoder RCE,
 # TLS certificate and DNS checks): never build on an older node:24 image.
 RUN node -e "const [a, b, c] = process.versions.node.split('.').map(Number); \
@@ -33,7 +35,7 @@ LABEL org.opencontainers.image.title="Freebox for Gladys Assistant CLY" \
 # ffmpeg: still-image capture from the Freebox camera streams.
 RUN apk add --no-cache dumb-init ffmpeg
 
-RUN echo '192.168.1.254    mafreebox.freebox.fr' >>/etc/hosts
+RUN echo '192.168.1.254    mafreebox.freebox.fr' \>\>/etc/hosts
 
 WORKDIR /app
 
