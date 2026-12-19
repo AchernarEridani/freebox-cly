@@ -33,7 +33,7 @@ LABEL org.opencontainers.image.title="Freebox for Gladys Assistant CLY" \
 # ffmpeg: still-image capture from the Freebox camera streams.
 RUN apk add --no-cache dumb-init ffmpeg
 
-RUN sh -c 'echo "192.168.1.254 mafreebox.freebox.fr" >>/etc/hosts'
+RUN echo "192.168.1.254 mafreebox.freebox.fr" >>/etc/hosts
 
 WORKDIR /app
 
