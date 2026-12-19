@@ -70,6 +70,12 @@
         "de": "Öffnen Sie nach dem Koppeln die Einstellungen Ihrer Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY) und aktivieren Sie die Berechtigungen Hausautomation, Kamera und Player. Ohne sie erscheinen die entsprechenden Geräte bei der Suche nicht. Die Aktion „Freebox neu starten“ benötigt zusätzlich die Berechtigung zum Ändern der Freebox-Einstellungen.",
         "es": "Tras la vinculación, abra los ajustes de su Freebox (Freebox OS > Settings > Access management > Applications > Gladys Assistant CLY) y active los permisos Domótica, Cámara y Player. Sin ellos, los dispositivos correspondientes no aparecerán durante la búsqueda. La acción «Reiniciar la Freebox» necesita además el permiso de modificación de los ajustes de la Freebox."
       }
+    },
+    {
+      "key": "freebox_ip",
+      "type": "string",
+      "label": { "en": "Freebox IP address", "fr": "Adresse IP de la Freebox" },
+      "placeholder": { "en": "192.168.1.254", "fr": "192.168.1.254" }
     }
   ],
   "actions": [
