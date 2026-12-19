@@ -92,7 +92,6 @@ jobs:
         with:
           add-hosts: mafreebox.freebox.fr:192.168.1.254
 
-
       - name: Build (no push)
         uses: docker/build-push-action@v7
         with:
