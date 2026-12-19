@@ -147,7 +147,6 @@ jobs:
             VERSION=${{ steps.meta.outputs.version }}
           labels: |
             ${{ steps.meta.outputs.label }}
-          add-hosts: mafreebox.freebox.fr:192.168.1.254
 
       - name: Docker build summary
         env:
